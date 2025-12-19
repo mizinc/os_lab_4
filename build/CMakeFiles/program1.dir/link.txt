@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/program1.dir/programs/program1.c.o -o program1  -Wl,-rpath,/home/huesos/oslab4/build libmethod1.so -lm 

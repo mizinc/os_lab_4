@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/program2.dir/programs/program2.c.o -o program2  /usr/lib/x86_64-linux-gnu/libdl.a 

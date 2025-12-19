@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -shared -Wl,-soname,libmethod1.so -o libmethod1.so CMakeFiles/method1.dir/src/method1.c.o  -lm 

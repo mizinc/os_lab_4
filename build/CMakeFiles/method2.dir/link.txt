@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC -shared -Wl,-soname,libmethod2.so -o libmethod2.so CMakeFiles/method2.dir/src/method2.c.o  -lm 

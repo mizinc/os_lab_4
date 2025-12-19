@@ -1,0 +1,6 @@
+/home/huesos/oslab4/build/CMakeFiles/method1.dir
+/home/huesos/oslab4/build/CMakeFiles/method2.dir
+/home/huesos/oslab4/build/CMakeFiles/program1.dir
+/home/huesos/oslab4/build/CMakeFiles/program2.dir
+/home/huesos/oslab4/build/CMakeFiles/edit_cache.dir
+/home/huesos/oslab4/build/CMakeFiles/rebuild_cache.dir
